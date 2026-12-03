@@ -1,0 +1,6 @@
+title: MSE and its gradient
+prompt: Implement `mse(pred, target)` and `mse_grad(pred, target)` for equal-length lists of floats. The gradient is
+  with respect to `pred` and is a list of the same length.
+minutes: 10
+hint: The derivative of (p - t)^2 / n with respect to p is 2 (p - t) / n.
+domain: math

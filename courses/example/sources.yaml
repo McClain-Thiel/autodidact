@@ -1,0 +1,16 @@
+# Source library: every reading/video/project can cite one of these by id.
+D2L_GD:
+  title: Dive into Deep Learning, 12.3 Gradient Descent
+  author: Zhang, Lipton, Li & Smola
+  url: https://d2l.ai/chapter_optimization/gd.html
+  type: textbook
+THREEB1B_GD:
+  title: Gradient descent, how neural networks learn
+  author: 3Blue1Brown
+  url: https://www.3blue1brown.com/lessons/gradient-descent
+  type: video
+MICROGRAD:
+  title: micrograd
+  author: Andrej Karpathy
+  url: https://github.com/karpathy/micrograd
+  type: code

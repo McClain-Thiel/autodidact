@@ -1,0 +1,42 @@
+/* 8-bit theme: hard pixel borders and shadows, Press Start 2P for display text, dark arcade palette. */
+@font-face {
+  font-family: 'Press Start 2P';
+  src: url('/fonts/PressStart2P.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root[data-theme='8bit'] {
+  color-scheme: dark;
+  --bg: #14112b;
+  --bg-pattern: linear-gradient(rgb(255 255 255 / .035) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / .035) 1px, transparent 1px);
+  --bg-pattern-size: 16px 16px;
+  --surface: #221c45;
+  --surface-2: #2f2760;
+  --cover-bg: repeating-linear-gradient(45deg, #2f2760 0 12px, #261f50 12px 24px);
+  --text: #f3efff;
+  --muted: #a49cc9;
+  --link: #5ee1ff;
+  --accent: #ffd23f;
+  --accent-text: #1a1433;
+  --ok: #4ade80;
+  --bad: #ff5d73;
+  --warn: #ff9f1c;
+  --boss-bg: #5a1730;
+  --boss-text: #ffd6dd;
+  --boss-bg-soft: #2a1636;
+  --code-bg: #0e0b20;
+  --code-text: #d7ffd9;
+  --border-color: #07051a;
+  --border-w: 3px;
+  --radius: 0;
+  --shadow: 5px 5px 0 #07051a;
+  --shadow-sm: 3px 3px 0 #07051a;
+  --bar-pattern: repeating-linear-gradient(90deg, transparent 0 10px, rgb(0 0 0 / .25) 10px 12px);
+  --font-display: 'Press Start 2P', ui-monospace, monospace;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --display-scale: .82;
+  --display-tracking: .02em;
+}
+
+:root[data-theme='8bit'] .course-cover span { text-shadow: 4px 4px 0 #07051a; }

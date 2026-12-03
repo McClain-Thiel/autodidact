@@ -1,0 +1,24 @@
+# Course manifest. `id` prefixes saved progress keys: do not rename it once you have progress.
+id: example
+title: Gradient descent in an afternoon
+description: A tiny example course that uses every activity type. Copy it as a starting point for your own.
+theme: 8bit
+domains:
+- id: math
+  name: Math
+  color: '#a855f7'
+- id: coding
+  name: Coding
+  color: '#3b82f6'
+diagnostics:
+- entry
+pages:
+- id: about
+  title: About this course
+units:
+- title: Losses and gradients
+  sessions:
+  - gd01-loss-and-gradient
+- title: Making it learn
+  sessions:
+  - gd02-the-training-loop

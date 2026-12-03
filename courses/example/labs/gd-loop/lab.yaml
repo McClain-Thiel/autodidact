@@ -1,0 +1,15 @@
+title: The loss goes the wrong way
+scenario: A one-parameter linear model y = w * x is trained with gradient descent, but the loss grows every step.
+  Find the bugs in `fit`, then make the tests pass.
+minutes: 20
+criteria:
+- '`gradient` returns d(MSE)/dw for y = w * x.'
+- '`fit` moves w against the gradient and returns the final w.'
+- Training on y = 3x recovers w ≈ 3.
+hints:
+- Check the sign of the update.
+- Check that the gradient is averaged over the examples, not summed.
+rubric:
+- '5 min: run the tests and read which ones fail.'
+- '10 min: fix the update and the gradient.'
+- '5 min: explain why a summed gradient diverges with this learning rate.'

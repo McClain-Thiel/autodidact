@@ -1,0 +1,39 @@
+id: entry
+title: Placement check
+minutes: 5
+questions:
+- id: entry-deriv
+  covers: 1
+  domain: math
+  type: numeric
+  prompt: What is the derivative of f(w) = (w − 3)² at w = 5?
+  answer: 4
+  explanation: f′(w) = 2(w − 3), so f′(5) = 4.
+- id: entry-direction
+  covers: 1
+  domain: math
+  type: mcq
+  prompt: The gradient at the current weights is positive. Which way does a gradient descent step move the weight?
+  options: [Up, Down, It depends on the learning rate's sign convention, Nowhere]
+  answer: 1
+  explanation: The update is w ← w − η·∇f, so a positive gradient decreases w.
+- id: entry-zero-grad
+  covers: 2
+  domain: coding
+  type: mcq
+  prompt: In a PyTorch training loop, what goes wrong if you never call `optimizer.zero_grad()`?
+  options:
+  - Nothing, gradients are overwritten each step
+  - Gradients accumulate across steps, so updates use the sum of all past gradients
+  - The loss is not computed
+  - The model switches to eval mode
+  answer: 1
+  explanation: '`.backward()` adds into `.grad`; you have to clear it between steps (or accumulate on purpose).'
+- id: entry-lr
+  covers: 2
+  domain: math
+  type: mcq
+  prompt: Gradient descent on f(w) = w² with learning rate 1.5, starting from w = 1. What happens?
+  options: [Converges to 0, Oscillates with growing magnitude, Stays at 1, Converges to 1.5]
+  answer: 1
+  explanation: Each step maps w → w − 1.5·2w = −2w, so |w| doubles every step.

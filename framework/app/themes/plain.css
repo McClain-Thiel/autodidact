@@ -1,0 +1,30 @@
+/* Plain theme: a quiet docs-style look. Exists mainly to keep the theme boundary honest. */
+:root[data-theme='plain'] {
+  color-scheme: light;
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --surface-2: #f0f0ec;
+  --cover-bg: #eef1f6;
+  --text: #1d1d1f;
+  --muted: #6b6b70;
+  --link: #2459d6;
+  --accent: #2459d6;
+  --accent-text: #ffffff;
+  --ok: #18864b;
+  --bad: #c2273d;
+  --warn: #b25e00;
+  --boss-bg: #fde8eb;
+  --boss-text: #8a1a2b;
+  --boss-bg-soft: #fff7f8;
+  --code-bg: #f4f4f1;
+  --code-text: #1d1d1f;
+  --border-color: #d9d9d4;
+  --border-w: 1px;
+  --radius: 8px;
+  --shadow: 0 1px 2px rgb(0 0 0 / .06);
+  --shadow-sm: none;
+  --font-display: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --display-scale: 1;
+}
